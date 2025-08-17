@@ -1,0 +1,321 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+.top{
+    height: 60px;
+}
+
+.Img-Sec{
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+
+.Img-Sec > img{
+    width: 100%;
+    height: 30rem;
+}
+
+.Img-Sec .text{
+    position: absolute;
+    color: darkblue;
+    left: 50%;
+    top: 50%;
+    font-size: 2rem;
+    transform: translate(-50%, -50%);
+}
+
+.Img-Sec .text > p{
+    color: darkblue;
+    text-align: center;
+}
+
+
+body{
+    background-image: url(./Images/Abstract-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.Wel-mess{
+    margin: 0.5rem;
+    background-color: cadetblue;
+    padding: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fs{
+    background-color: black;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.d{
+    color: white;
+}
+
+.oul{
+    list-style: none;
+    font-weight: bolder;
+}
+
+.oul a{
+    text-decoration: none;
+    color: white;
+}
+
+.F-H{
+    font-size: 1.5rem;
+}
+
+.d > p{
+    font-weight: bolder;
+}
+
+#CR{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+
+
+/* Default styles go above media queries (for desktop or large screens) */
+
+/* -------- Small Devices (Phones) -------- */
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .Img-Sec img {
+        width: 100%;
+        height: auto;
+    }
+
+    .text h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .text p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .msg {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dir-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Submit input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .Submit button {
+        width: 100%;
+    }
+
+    .ai {
+        margin-bottom: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .container .text input,
+    .container .text textarea {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    footer .fs {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .d {
+        margin-bottom: 20px;
+    }
+}
+
+/* -------- Medium Devices (Tablets) -------- */
+@media (min-width: 577px) and (max-width: 992px) {
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    .text h1 {
+        font-size: 2rem;
+    }
+
+    .text p {
+        font-size: 1.1rem;
+    }
+
+    .msg {
+        flex-direction: column;
+    }
+
+    .Submit input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    .Submit button {
+        width: 50%;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .container .text input,
+    .container .text textarea {
+        width: 90%;
+    }
+}
+
+
+
+
+
+
+
+
+/* Default styles go above media queries (for desktop or large screens) */
+
+/* -------- Small Devices (Phones) -------- */
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .Img-Sec img {
+        width: 100%;
+        height: auto;
+    }
+
+    .text h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .text p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .msg {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dir-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .Submit input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .Submit button {
+        width: 100%;
+    }
+
+    .ai {
+        margin-bottom: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .container .text input,
+    .container .text textarea {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    footer .fs {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .d {
+        margin-bottom: 20px;
+    }
+}
+
+/* -------- Medium Devices (Tablets) -------- */
+@media (min-width: 577px) and (max-width: 992px) {
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+
+    .text h1 {
+        font-size: 2rem;
+    }
+
+    .text p {
+        font-size: 1.1rem;
+    }
+
+    .msg {
+        flex-direction: column;
+    }
+
+    .Submit input {
+        width: 80%;
+        margin-bottom: 10px;
+    }
+
+    .Submit button {
+        width: 50%;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .container .text input,
+    .container .text textarea {
+        width: 90%;
+    }
+}
